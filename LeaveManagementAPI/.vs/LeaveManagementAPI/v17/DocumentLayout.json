@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|c:\\users\\adimin\\desktop\\employeemanagementsystem\\leavemanagementapi\\leavemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|solutionrelative:leavemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|c:\\users\\adimin\\desktop\\employeemanagementsystem\\leavemanagementapi\\leavemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|solutionrelative:leavemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|c:\\users\\adimin\\desktop\\employeemanagementsystem\\leavemanagementapi\\leavemanagementapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|solutionrelative:leavemanagementapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|c:\\users\\adimin\\desktop\\employeemanagementsystem\\leavemanagementapi\\leavemanagementapi\\leavemanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|solutionrelative:leavemanagementapi\\leavemanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|c:\\users\\adimin\\desktop\\employeemanagementsystem\\leavemanagementapi\\leavemanagementapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|solutionrelative:leavemanagementapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|c:\\users\\adimin\\desktop\\employeemanagementsystem\\leavemanagementapi\\leavemanagementapi\\models\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|solutionrelative:leavemanagementapi\\models\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|c:\\users\\adimin\\desktop\\employeemanagementsystem\\leavemanagementapi\\leavemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4AA362B4-9307-4C3D-BA82-933C72AE3FB4}|LeaveManagementAPI\\LeaveManagementAPI.csproj|solutionrelative:leavemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "LeaveManagementAPI\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "LeaveManagementAPI\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T07:37:45.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "LeaveManagementAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\appsettings.json",
+              "RelativeToolTip": "LeaveManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-26T07:00:55.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LeaveManagementAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LeaveManagementAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:57:42.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Models\\Employees.cs",
+              "RelativeDocumentMoniker": "LeaveManagementAPI\\Models\\Employees.cs",
+              "ToolTip": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Models\\Employees.cs",
+              "RelativeToolTip": "LeaveManagementAPI\\Models\\Employees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:56:40.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "LeaveManagementAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "LeaveManagementAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:27:24.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LeaveManagementAPI.http",
+              "DocumentMoniker": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\LeaveManagementAPI.http",
+              "RelativeDocumentMoniker": "LeaveManagementAPI\\LeaveManagementAPI.http",
+              "ToolTip": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\LeaveManagementAPI.http",
+              "RelativeToolTip": "LeaveManagementAPI\\LeaveManagementAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-26T06:27:20.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "LeaveManagementAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\ADIMIN\\Desktop\\EmployeeManagementSystem\\LeaveManagementAPI\\LeaveManagementAPI\\Program.cs",
+              "RelativeToolTip": "LeaveManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:27:19.433Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
